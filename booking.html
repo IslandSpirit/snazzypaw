@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+
+<html lang="en-NZ"> 
+    <!--remember to add extra lang for multi-language (sounds)--> 
+    
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- (content) width=device-width : relative CSS pixels -->
+    <!-- (content) initial-scale : potion when loaded = 1:1 --> 
+
+   <link rel="stylesheet" href="style.css" />
+   <title>Snazzy Paw</title>
+
+</head>
+
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main menu">
+        <!-- aria-label : for Screen reader -->
+        
+            <div class="brand-container">
+                <div class="brand">
+                    <a href="index.html">
+                    <img src="image/SnazzyPawLogo.png" alt="Snazzy Paw - Back to Home" width="150" height="150">
+                    </a>
+                </div>
+
+                <div class="site-name">
+                    <h1><a href="index.html">Snazzy Paw</a></h1>
+                    <p>Open Monday to Saturday, from 9 am to 5 pm.</p>
+                </div>
+            </div>
+
+			<!--Burger-->
+			<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+			<label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
+
+            <div class="nav-links">
+                <a href="index.html">About</a>
+                <a href="booking.html" class="active">Booking</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+                
+        </nav>
+    </header>
+  
+    <main>
+	
+		<div class="main-centred">
+	    <h1><strong>Booking</strong></h1>   
+			
+			<div class="card-left">
+			
+				 <form class="booking-form" action="/submit" method="post">
+				 
+					 <div class="form-row">
+						<label for="first-name">First Name:</label>
+						<input id="first-name" name="first_name" type="text" required placeholder="your first name" /> 
+					 </div>
+					 
+					 <div class="form-row">
+						<label for="last-name">Last Name:</label>
+						<input id="last-name" name="last_name" type="text" required placeholder="your last name" /> 
+					 </div>
+					 
+					 <div class="form-row">
+						<label for="email">E-mail:</label>
+						<input id="email" name="email" type="email" required placeholder="you@example.com" /> 
+					 </div>
+
+					 <div class="form-row">
+						<label for="contact-method">Prefer way of contact :</label>
+							<select id="contact-method" name="contact_method" required>
+								<option value="">Please select</option>
+								<option value="email">Email</option>
+								<option value="phone">Phone</option>
+							</select>
+					 </div>
+
+					 <div class="form-row">
+						<label for="pet-name">Pet name :</label>
+						<input id="pet-name" name="pet_name" type="text" required placeholder="your pet's name" /> 
+					 </div>
+					 
+					 <!-- conntect to calendar -->
+					 <div class="form-row"> 
+						<label for="booking-date">Date :</label>
+						<input id="booking-date" name="booking_date" type="date" /> 
+					 </div>
+					 <!-- conntect to calendar -->
+					 
+					 <div class="form-row">
+						<label for="booking-time">Time :</label>
+							<select id="booking-time" name="booking_time" required>
+								<option value="">Select a time</option>
+								<option value="9:00">9:00</option>
+								<option value="11:00">11:00</option>
+								<option value="13:00">13:00</option>
+								<option value="15:00">15:00</option>
+							</select>
+					 </div>						 
+					 					 
+					 <div class="form-row--textarea"> 
+						<label for="other-info">Other information :</label>
+						<textarea id="other-info" name="other_info" rows="5" placeholder="Dog breed, allergies, or any other note you like to let us know"></textarea> 
+					 </div>
+					 
+					 <div class="form-action">
+						<button type="button" class="submit-btn" onclick="window.location.href='ComingSoon.html'">Submit</button>
+					 </div>
+					 
+				 </form>
+				 
+			</div> 
+			 
+			 
+			 
+			<div class="card-right">
+			    <div class="card-right-calendar">
+					<h2>December 2026</h2>
+					
+					<div class="calendar-grid">
+						<!-- Weekdays -->
+						<span class="weekday">Mon</span>
+						<span class="weekday">Tue</span>
+						<span class="weekday">Wed</span>
+						<span class="weekday">Thu</span>
+						<span class="weekday">Fri</span>
+						<span class="weekday">Sat</span>
+						<span class="weekday">Sun</span>
+
+						<!-- Empty spaces before December 1 -->
+						<span></span>
+
+						<!-- Dates -->
+						<span>1</span>
+						<span>2</span>
+						<span>3</span>
+						<span>4</span>
+						<span>5</span>
+						<span>6</span>
+						<span>7</span>
+						<span>8</span>
+						<span>9</span>
+						<span>10</span>
+						<span>11</span>
+						<span>12</span>
+						<span>13</span>
+						<span>14</span>
+						<span>15</span>
+						<span>16</span>
+						<span>17</span>
+						<span>18</span>
+						<span>19</span>
+						<span>20</span>
+						<span>21</span>
+						<span>22</span>
+						<span>23</span>
+						<span class="today">24</span>
+						<span class="special">25</span>
+						<span>26</span>
+						<span>27</span>
+						<span>28</span>
+						<span>29</span>
+						<span>30</span>
+						<span>31</span>
+
+					</div>
+				</div>
+			</div>
+			
+			
+						
+			<div id="privacy-policy" class="card-left">
+				<h2>Privacy Policy</h2>
+				
+					<details class="reusable-button">
+					<summary class="button-content">
+						<span class="plus-btn" aria-hidden="true"></span>
+						<span>Privacy Policy</span>
+					</summary>
+					<div class="button-content-detail">
+						<h3>1. Information We Collect</h3>
+						<p>
+							When you make a booking, we collect your first name,
+							last name, email address, phone number and pet's name.
+							This information helps us manage appointments
+							and communicate with you.
+						</p>
+
+						<h3>2. How We Use Your Information</h3>
+						<p>
+							We use your information to confirm bookings,
+							send appointment reminders, respond to enquiries
+							and provide our pet salon services.
+							We do not sell your personal information.
+						</p>
+
+						<h3>3. Gift Voucher Payments</h3>
+						<p>
+							When purchasing gift vouchers, payment details
+							may be processed by a trusted third-party provider.
+							Where payments are handled entirely by that provider,
+							we do not store your full credit card details.
+						</p>
+
+						<h3>4. Information Security</h3>
+						<p>
+							We take reasonable steps to protect your personal
+							information from unauthorised access, loss or misuse.
+							Access to customer information is limited to
+							authorised staff and service providers.
+						</p>
+
+						<h3>5. Sharing Information</h3>
+						<p>
+							We may share necessary information with trusted
+							service providers, such as booking systems,
+							payment processors and website hosting services.
+							We only share information for legitimate business
+							purposes or when required by law.
+						</p>
+
+						<h3>6. Your Privacy Rights</h3>
+						<p>
+							Under the New Zealand Privacy Act 2020,
+							you may request access to your personal information
+							or ask us to correct inaccurate details.
+						</p>
+
+						<h3>7. Contact Us</h3>
+						<p>
+							If you have questions about your personal information
+							or how it is handled, please contact us at
+							<a href="mailto:info@snazzypaw.com">info@snazzypaw.com</a>
+						</p>
+					</div>
+					</details>
+			</div>
+			<div class="div-right is-empty" aria-hidden="true"></div>
+
+
+			<div id="term-of-use" class="card-left">
+				<h2>Term of Use</h2>
+				
+					<details class="reusable-button">
+					<summary class="button-content">
+						<span class="plus-btn" aria-hidden="true"></span>
+						<span>Term of Use</span>
+					</summary>
+					<div class="button-content-detail">
+						<h3>1. Booking Appointments</h3>
+						<p>
+							By booking an appointment with our pet salon,
+							you agree to provide accurate personal and pet
+							information. All bookings are subject to availability.
+						</p>
+
+						<h3>2. Cancellations and Changes</h3>
+						<p>
+							If you need to cancel or reschedule your appointment,
+							please contact us as early as possible.
+							We may contact you if changes to your booking are required.
+						</p>
+
+						<h3>3. Gift Vouchers</h3>
+						<p>
+							Gift vouchers can be used for eligible salon services.
+							Voucher expiry dates and conditions will be provided
+							at the time of purchase. Refunds and cancellations
+							are subject to applicable New Zealand consumer laws.
+						</p>
+
+						<h3>4. Payments</h3>
+						<p>
+							Online payments may be processed through a secure
+							third-party payment provider. Please ensure your
+							payment information is accurate before purchasing.
+						</p>
+
+						<h3>5. Website Use</h3>
+						<p>
+							You agree not to misuse our website, provide false
+							information or attempt to access another customer's
+							personal information.
+						</p>
+
+						<h3>6. Changes to Terms</h3>
+						<p>
+							We may update these Terms of Use when necessary.
+							The latest version will be available on our website.
+						</p>
+					</div>
+					</details>
+			</div>
+			<div class="div-right is-empty" aria-hidden="true"></div>
+		
+		</div>
+    
+	</main>
+
+
+    <!---FOOTER-->   
+    <footer class="site-footer">
+
+        <div class="footer-left">    
+            <p class="copyright">
+            © 2026 Snazzy Paws Grooming Ltd | Website by <strong>Pixel Perfect Web Studio</strong>
+            </p>
+            <nav class="policy-links" aria-label="Privacy Policy and Term of Use">
+            <a href="booking.html#privacy-policy">Privacy Policy</a>
+            <span>/</span>
+            <a href="booking.html#term-of-use">Terms of Use</a>
+            </nav>
+        </div>
+
+        <div class="footer-right">
+            <nav class="social-links" aria-label="Social Media Links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <img src="image/Instagram.png" alt="Instagram Link" width="30" height="30"></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <img src="image/Facebook.png" alt="Facebook Link" width="30" height="30"></a>
+                <!-- noopener : null to window.opner (privacy and data security protection) -->
+            </nav>
+            <p> Mon - Sat , 9 am - 5 pm </p>             
+        </div>
+
+    </footer>
+    <!--FOOTER END--> 
+
+</body>
+</html>

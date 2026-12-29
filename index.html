@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+
+<html lang="en-NZ"> 
+    <!--remember to add extra lang for multi-language (sounds)--> 
+    
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- (content) width=device-width : relative CSS pixels -->
+    <!-- (content) initial-scale : potion when loaded = 1:1 --> 
+     
+   <link rel="stylesheet" href="style.css" />
+   <title>Snazzy Paw</title>
+
+</head>
+
+
+<body>
+
+    <!-- HEADER-->
+    <header class="site-header">
+    <nav class="navbar" aria-label="Main menu">
+    <!-- aria-label : for Screen reader -->
+    
+    <div class="brand-container">
+      <div class="brand">
+        <a href="index.html">
+        <img src="image/SnazzyPawLogo.png" alt="Snazzy Paw - Back to Home" width="150" height="150">
+        </a>
+      </div>
+
+      <div class="site-name">
+        <h1><a href="index.html">Snazzy Paw</a></h1>
+        <p>Open Monday to Saturday, from 9 am to 5 pm.</p>
+      </div>
+    </div>
+
+    <!--Burger-->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+    <label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">About</a>
+        <a href="booking.html">Booking</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+    </header>
+    <!-- HEADER END -->
+
+    <!-- MAIN -->
+    <main>
+        <div class="main-centred">
+        <h1><strong>About</strong></h1>  
+        
+            <div class="card-left">
+                <h2>Our Value</h2>
+
+                    <div>
+                        <h3>Gentle, Health-First Care</h3>
+                        <p>Your pet's long-term well-being is at the heart of everything we do. We select only mild, skin-friendly shampoos and conditioners designed to nourish your companion safely without harsh chemicals.</p>
+                    </div>
+
+                    <div>
+                        <h3>Eco-Friendly &amp; Sustainable</h3>
+                        <p>At Snazzy Paw, we love our planet just as much as we love pets. From biodegradable formulas to recyclable bottles and sustainable grooming tools, we strive to minimize our environmental pawprint every single day.</p>
+                    </div>
+
+                    <div>
+                        <h3>Open Communication &amp; Happy Pets</h3>
+                        <p>Every pet is unique. We take the time to consult closely with you before every session, tailoring our grooming approach to keep your furry friend calm, comfortable, and genuinely happy from start to finish.</p>
+                    </div>
+            </div>
+            <div class="card-right">
+                <div class="card-right-OurValue">
+                    <img src="image/TIKITA-TOILETTAGE-2.jpg" alt="Grooming pet" width="380" height="270">
+                </div>
+            </div>
+            
+
+            <div class="card-left">
+                <h2>Service Highlight</h2>
+
+                    <details class="reusable-button">
+                        <summary class="button-content">
+                        <span class="plus-btn" aria-hidden="true"></span>
+                        <span>Our Services</span>
+                        </summary>
+
+                        <div class="button-content-detail">
+                        <p>Tailored Grooming &amp; Care Services</p>
+                        <p>We offer complete grooming solutions for every life stage and coat type:</p>
+                        <ul>
+                            <li><strong>Everyday Grooming:</strong> Bath &amp; brush, breed-standard or custom haircuts, and express touch-ups.</li>
+                            <li><strong>Hygiene &amp; Skin Care:</strong> Nail trims, ear cleaning, teeth brushing, de-shedding, medicated baths, and flea &amp; tick treatments.</li>
+                            <li><strong>Signature Packages:</strong> Gentle puppy introductions, senior comfort care, full grooming, and luxury spa packages.</li>
+                        </ul>
+                        </div>
+                    </details>
+
+                    <details class="reusable-button">
+                        <summary class="button-content">
+                        <span class="plus-btn" aria-hidden="true"></span>
+                        <span>Our Facilities</span>
+                        </summary>
+
+                        <div class="button-content-detail">
+                        <p>Modern, Pet-Friendly Salon Equipment :</p>
+                        <p>Our salon is equipped with walk-in stainless steel hydro-baths, non-slip hydraulic grooming tables, and ultra-quiet variable-speed dryers to keep every pet safe and stress-free. All shears and clippers are UV-sterilized between appointments, and our calm, crate-free lounge features soothing music while your pet waits.</p>
+                        </div>
+                    </details>
+            </div>
+            <div class="div-right is-empty" aria-hidden="true"></div>
+
+
+            <div class="card-left">
+                <h2>Know Your Pet</h2>
+                    <section class="pet-education" aria-labelledby="edu-heading">                
+                        <p>Keeping your pet looking and feeling their best starts at home. Regular care between grooming appointments prevents painful matting and keeps their skin healthy.</p>
+                      
+                            <article class="edu-card">
+                            <h3>1. Brush Before Bathing</h3>                            
+                            <p>Water tightens tangles into solid mats. Always gently brush out knots <strong>before</strong> giving your pet a bath, paying extra attention behind the ears and under the legs.</p>
+                            
+                            </article>
+
+                            <article class="edu-card">
+                            <h3>2. Check Paws &amp; Nails Regularly</h3>
+                            <p>Long nails can affect your pet's posture and cause joint discomfort. If you hear nails clicking on hard floors, it is time for a trim—our gentle nail-clipping service is always available.</p>
+                            </article>
+
+                            <article class="edu-card">
+                            <h3>3. Keep Ears Dry &amp; Clean</h3>
+                            <p>Floppy-eared breeds are prone to trapped moisture after walks or baths. Gently wipe the outer ear with a soft, dry cloth and watch for redness or unusual odours.</p>
+                            </article>
+
+                            <aside class="edu-tip" aria-label="Groomer's Pro Tip">
+                            <strong>Groomer's Tip:</strong> Start handling your puppy or kitten's paws, ears, and coat early with plenty of treats—positive associations make salon visits stress-free!
+                            </aside>
+                    </section>
+
+                    <div class="card-left-KnowYourPet">
+                        <div class="video-wrapper">
+                            <iframe
+                                width="560"
+                                height="315"
+                                src="https://www.youtube.com/embed/tF7AsZlkG88"
+                                title="General Dog Care - Dogs N All"
+                                allow="autoplay; encrypted-media"
+                                allowfullscreen>
+                            </iframe>
+                            <p class="video-fallback">
+                            Video not loading? 
+                            <a href="https://www.youtube.com/watch?v=tF7AsZlkG88&source_ve_path=MTc4NDI0" target="_blank" rel="noopener noreferrer">Watch it on YouTube.</a>
+                            </p>
+                        </div>                        
+                    </div>
+            </div>
+            <div class="card-right">
+                <div class="card-right-KnowYourPet">
+                    <img src="image/Animal_Care_DPLA.jpg" alt="Grooming pet" width="350" height="480">
+                </div>
+            </div>
+
+            <div class="card-left">
+                <h2>Buy a gift voucher</h2>
+                    <div class="card-left-BuyAVoucher">
+                        <p> Check out our service / buy a gift voucher ! </p>
+                        <a href="services.html">
+                        <img src="image/Learnmore.png" alt="Services" width="240" height="60">
+                        </a>
+                    </div>
+            </div>
+            <div class="div-right is-empty" aria-hidden="true"></div>
+        </div>
+        <div class="card-centered">
+            <a href="booking.html">
+            <img src="image/Booknow.png" alt="Booking Page" width="240" height="60">
+            </a>
+        </div>
+
+    </main>
+    <!-- MAIN END-->
+
+    <!---FOOTER-->   
+    <footer class="site-footer">
+
+        <div class="footer-left">    
+            <p class="copyright">
+            © 2026 Snazzy Paws Grooming Ltd | Website by <strong>Pixel Perfect Web Studio</strong>
+            </p>
+
+            <nav class="policy-links" aria-label="Privacy Policy and Term of Use">
+            <a href="booking.html#privacy-policy">Privacy Policy</a>
+            <span>/</span>
+            <a href="booking.html#term-of-use">Terms of Use</a>
+            </nav>
+        </div>
+
+        <div class="footer-right">
+            <nav class="social-links" aria-label="Social Media Links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <img src="image/Instagram.png" alt="Instagram Link" width="30" height="30"></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <img src="image/Facebook.png" alt="Facebook Link" width="30" height="30"></a>
+                <!-- noopener : null to window.opner (privacy and data security protection) -->
+            </nav>
+            <p> Mon - Sat , 9 am - 5 pm </p>             
+        </div>
+
+    </footer>
+    <!--FOOTER END-->   
+
+</body>
+</html>
